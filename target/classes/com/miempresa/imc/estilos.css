@@ -1,0 +1,200 @@
+/* Base */
+.root-pane {
+    -fx-background-color: #F4F6FB;
+    -fx-font-family: "Segoe UI", "Roboto", "Arial", sans-serif;
+}
+
+.card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 16px;
+    -fx-border-color: #E5E7EB;
+    -fx-border-radius: 16px;
+    -fx-border-width: 1px;
+    -fx-effect: dropshadow(gaussian, rgba(17, 24, 39, 0.10), 20, 0.15, 0, 6);
+}
+
+/* Tipografía */
+.title-label {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1F2937;
+}
+
+.subtitle-label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #6B7280;
+    -fx-text-alignment: center;
+    -fx-alignment: center;
+}
+
+.field-label {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #374151;
+}
+
+/* Campos de texto */
+.input-field {
+    -fx-background-color: #F9FAFB;
+    -fx-border-color: #D1D5DB;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-padding: 10px 12px 10px 12px;
+    -fx-font-size: 14px;
+    -fx-text-fill: #111827;
+    -fx-prompt-text-fill: #9CA3AF;
+}
+
+.input-field:hover {
+    -fx-border-color: #A5B4FC;
+}
+
+.input-field:focused {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #4F46E5;
+    -fx-border-width: 1.5px;
+    -fx-effect: dropshadow(gaussian, rgba(79, 70, 229, 0.18), 10, 0.2, 0, 0);
+}
+
+.input-field.field-error {
+    -fx-border-color: #DC2626;
+    -fx-border-width: 1.5px;
+    -fx-background-color: #FEF2F2;
+}
+
+/* Botones */
+.btn-primary {
+    -fx-background-color: #4F46E5;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-border-color: transparent;
+    -fx-border-radius: 10px;
+    -fx-padding: 11px 24px 11px 24px;
+    -fx-cursor: hand;
+}
+
+.btn-primary:hover {
+    -fx-background-color: #4338CA;
+}
+
+.btn-primary:pressed {
+    -fx-background-color: #3730A3;
+}
+
+.btn-primary:focused {
+    -fx-effect: dropshadow(gaussian, rgba(79, 70, 229, 0.35), 12, 0.2, 0, 0);
+}
+
+.btn-secondary {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #374151;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-border-color: #D1D5DB;
+    -fx-border-radius: 10px;
+    -fx-border-width: 1px;
+    -fx-padding: 11px 24px 11px 24px;
+    -fx-cursor: hand;
+}
+
+.btn-secondary:hover {
+    -fx-background-color: #F3F4F6;
+    -fx-border-color: #9CA3AF;
+}
+
+.btn-secondary:pressed {
+    -fx-background-color: #E5E7EB;
+}
+
+.btn-secondary:focused {
+    -fx-border-color: #4F46E5;
+}
+
+/* Área de resultado */
+.result-box {
+    -fx-background-color: #F8FAFC;
+    -fx-background-radius: 12px;
+    -fx-border-color: #E5E7EB;
+    -fx-border-radius: 12px;
+    -fx-border-width: 1px;
+    -fx-padding: 20px 16px 20px 16px;
+    -fx-min-height: 140px;
+}
+
+.result-caption {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #6B7280;
+}
+
+.result-value {
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1F2937;
+}
+
+.result-category {
+    -fx-font-size: 14px;
+    -fx-text-fill: #4B5563;
+    -fx-text-alignment: center;
+}
+
+.message-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #6B7280;
+    -fx-min-height: 18px;
+}
+
+.message-label.error {
+    -fx-text-fill: #DC2626;
+    -fx-font-weight: bold;
+}
+
+.message-label.success {
+    -fx-text-fill: #16A34A;
+    -fx-font-weight: bold;
+}
+
+/* Estados visuales por categoría */
+.result-box.estado-bajo-peso {
+    -fx-background-color: #EFF6FF;
+    -fx-border-color: #93C5FD;
+}
+
+.result-box.estado-normal {
+    -fx-background-color: #F0FDF4;
+    -fx-border-color: #86EFAC;
+}
+
+.result-box.estado-sobrepeso {
+    -fx-background-color: #FFFBEB;
+    -fx-border-color: #FCD34D;
+}
+
+.result-box.estado-obesidad {
+    -fx-background-color: #FEF2F2;
+    -fx-border-color: #FCA5A5;
+}
+
+.result-category.estado-bajo-peso {
+    -fx-text-fill: #1D4ED8;
+    -fx-font-weight: bold;
+}
+
+.result-category.estado-normal {
+    -fx-text-fill: #15803D;
+    -fx-font-weight: bold;
+}
+
+.result-category.estado-sobrepeso {
+    -fx-text-fill: #B45309;
+    -fx-font-weight: bold;
+}
+
+.result-category.estado-obesidad {
+    -fx-text-fill: #B91C1C;
+    -fx-font-weight: bold;
+}

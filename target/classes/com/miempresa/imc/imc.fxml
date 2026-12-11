@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane xmlns="http://javafx.com/javafx/21"
+           xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="com.miempresa.imc.ImcController"
+           stylesheets="@estilos.css"
+           styleClass="root-pane">
+
+    <children>
+        <VBox alignment="TOP_CENTER"
+              maxHeight="580"
+              maxWidth="440"
+              spacing="18"
+              styleClass="card">
+            <padding>
+                <Insets top="32" right="32" bottom="32" left="32" />
+            </padding>
+
+            <children>
+                <VBox alignment="CENTER" spacing="6">
+                    <children>
+                        <Label text="Calculadora de IMC" styleClass="title-label" />
+                        <Label text="Ingresa tu peso y estatura para conocer tu índice de masa corporal."
+                               wrapText="true"
+                               styleClass="subtitle-label" />
+                    </children>
+                </VBox>
+
+                <VBox spacing="8" styleClass="form-group">
+                    <children>
+                        <Label text="Peso (kg)" styleClass="field-label" />
+                        <TextField fx:id="txtPeso"
+                                   promptText="Ejemplo: 70.5"
+                                   styleClass="input-field" />
+                    </children>
+                </VBox>
+
+                <VBox spacing="8" styleClass="form-group">
+                    <children>
+                        <Label text="Estatura (m)" styleClass="field-label" />
+                        <TextField fx:id="txtEstatura"
+                                   promptText="Ejemplo: 1.75"
+                                   styleClass="input-field" />
+                    </children>
+                </VBox>
+
+                <HBox alignment="CENTER" spacing="12" styleClass="actions-row">
+                    <children>
+                        <Button fx:id="btnCalcular"
+                                text="Calcular IMC"
+                                onAction="#calcularImc"
+                                mnemonicParsing="false"
+                                defaultButton="true"
+                                prefWidth="180"
+                                styleClass="btn-primary" />
+                        <Button fx:id="btnLimpiar"
+                                text="Limpiar"
+                                onAction="#limpiarFormulario"
+                                mnemonicParsing="false"
+                                cancelButton="true"
+                                prefWidth="120"
+                                styleClass="btn-secondary" />
+                    </children>
+                </HBox>
+
+                <VBox fx:id="boxResultado"
+                      alignment="CENTER"
+                      spacing="8"
+                      styleClass="result-box">
+                    <children>
+                        <Label text="TU RESULTADO" styleClass="result-caption" />
+                        <Label fx:id="lblValorImc" text="--" styleClass="result-value" />
+                        <Label fx:id="lblCategoria"
+                               text="Ingresa tus datos para ver el resultado."
+                               wrapText="true"
+                               styleClass="result-category" />
+                    </children>
+                </VBox>
+
+                <Label fx:id="lblMensaje"
+                       text=""
+                       wrapText="true"
+                       styleClass="message-label" />
+            </children>
+        </VBox>
+    </children>
+</StackPane>
